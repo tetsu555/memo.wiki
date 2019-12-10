@@ -21,6 +21,8 @@ PyAutoGui
  https://qiita.com/hirohiro77/items/78e26a59c2e45a0fe4e3
 
 日付
+ http://liibercraft.com/archives/831
+
 　import datetime で実行日を取得
 　today = datetime.date.today()
 
